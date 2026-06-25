@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">환율 변환기</string>
+
+    <!-- Top Bar -->
+    <string name="top_bar_title">환율 변환기</string>
+
+    <!-- Labels -->
+    <string name="from_label">대상</string>
+    <string name="to_label">변환</string>
+    <string name="amount_label">금액</string>
+    <string name="converted_label">변환 결과</string>
+    <string name="exchange_rates_title">환율</string>
+    <string name="updated_label">업데이트: %1$s</string>
+    <string name="rate_summary">1 %1$s = %2$s %3$s</string>
+
+    <!-- Actions -->
+    <string name="swap_desc">통화 교환</string>
+    <string name="retry">재시도</string>
+    <string name="search_currency">통화 검색…</string>
+
+    <!-- Status -->
+    <string name="loading">환율 정보를 가져오는 중…</string>
+    <string name="error_default">네트워크 오류입니다. 연결을 확인해 주세요.</string>
+    <string name="error_retry_hint">재시도 버튼을 눌러 다시 시도하세요.</string>
+
+    <!-- Language -->
+    <string name="language_selector">언어</string>
+    <string name="lang_en">English</string>
+    <string name="lang_zh">中文</string>
+    <string name="lang_ja">日本語</string>
+    <string name="lang_ko">한국어</string>
+
+    <!-- Currency Names -->
+    <string name="currency_aud">호주 달러</string>
+    <string name="currency_bgn">불가리아 레프</string>
+    <string name="currency_brl">브라질 레알</string>
+    <string name="currency_cad">캐나다 달러</string>
+    <string name="currency_chf">스위스 프랑</string>
+    <string name="currency_cny">중국 위안</string>
+    <string name="currency_czk">체코 코루나</string>
+    <string name="currency_dkk">덴마크 크로네</string>
+    <string name="currency_eur">유로</string>
+    <string name="currency_gbp">영국 파운드</string>
+    <string name="currency_hkd">홍콩 달러</string>
+    <string name="currency_huf">헝가리 포린트</string>
+    <string name="currency_idr">인도네시아 루피아</string>
+    <string name="currency_ils">이스라엘 신셰켈</string>
+    <string name="currency_inr">인도 루피</string>
+    <string name="currency_isk">아이슬란드 크로나</string>
+    <string name="currency_jpy">일본 엔</string>
+    <string name="currency_krw">대한민국 원</string>
+    <string name="currency_mxn">멕시코 페소</string>
+    <string name="currency_myr">말레이시아 링깃</string>
+    <string name="currency_nok">노르웨이 크로네</string>
+    <string name="currency_nzd">뉴질랜드 달러</string>
+    <string name="currency_php">필리핀 페소</string>
+    <string name="currency_pln">폴란드 즈워티</string>
+    <string name="currency_ron">루마니아 레우</string>
+    <string name="currency_sek">스웨덴 크로나</string>
+    <string name="currency_sgd">싱가포르 달러</string>
+    <string name="currency_thb">태국 바트</string>
+    <string name="currency_try">터키 리라</string>
+    <string name="currency_usd">미국 달러</string>
+    <string name="currency_zar">남아프리카 공화국 랜드</string>
+</resources>

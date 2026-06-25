@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Source icon (not needed in repo)
+/app_icon.png
+
+# Release keystore & signing configs (keep private)
+*.keystore
+keystore.properties
+
+# Node modules (from image processing)
+node_modules/
+package.json
+package-lock.json

@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">通貨コンバーター</string>
+
+    <!-- Top Bar -->
+    <string name="top_bar_title">通貨コンバーター</string>
+
+    <!-- Labels -->
+    <string name="from_label">変換元</string>
+    <string name="to_label">変換先</string>
+    <string name="amount_label">金額</string>
+    <string name="converted_label">変換結果</string>
+    <string name="exchange_rates_title">為替レート</string>
+    <string name="updated_label">更新日時：%1$s</string>
+    <string name="rate_summary">1 %1$s = %2$s %3$s</string>
+
+    <!-- Actions -->
+    <string name="swap_desc">通貨を入れ替え</string>
+    <string name="retry">再試行</string>
+    <string name="search_currency">通貨を検索…</string>
+
+    <!-- Status -->
+    <string name="loading">為替レートを取得中…</string>
+    <string name="error_default">ネットワークエラー。接続を確認してください。</string>
+    <string name="error_retry_hint">再試行ボタンをタップしてください。</string>
+
+    <!-- Language -->
+    <string name="language_selector">言語</string>
+    <string name="lang_en">English</string>
+    <string name="lang_zh">中文</string>
+    <string name="lang_ja">日本語</string>
+    <string name="lang_ko">한국어</string>
+
+    <!-- Currency Names -->
+    <string name="currency_aud">オーストラリアドル</string>
+    <string name="currency_bgn">ブルガリアレフ</string>
+    <string name="currency_brl">ブラジルレアル</string>
+    <string name="currency_cad">カナダドル</string>
+    <string name="currency_chf">スイスフラン</string>
+    <string name="currency_cny">中国人民元</string>
+    <string name="currency_czk">チェココルナ</string>
+    <string name="currency_dkk">デンマーククローネ</string>
+    <string name="currency_eur">ユーロ</string>
+    <string name="currency_gbp">英ポンド</string>
+    <string name="currency_hkd">香港ドル</string>
+    <string name="currency_huf">ハンガリーフォリント</string>
+    <string name="currency_idr">インドネシアルピア</string>
+    <string name="currency_ils">イスラエル新シェケル</string>
+    <string name="currency_inr">インドルピー</string>
+    <string name="currency_isk">アイスランドクローナ</string>
+    <string name="currency_jpy">日本円</string>
+    <string name="currency_krw">韓国ウォン</string>
+    <string name="currency_mxn">メキシコペソ</string>
+    <string name="currency_myr">マレーシアリンギット</string>
+    <string name="currency_nok">ノルウェークローネ</string>
+    <string name="currency_nzd">ニュージーランドドル</string>
+    <string name="currency_php">フィリピンペソ</string>
+    <string name="currency_pln">ポーランドズウォティ</string>
+    <string name="currency_ron">ルーマニアレウ</string>
+    <string name="currency_sek">スウェーデンクローナ</string>
+    <string name="currency_sgd">シンガポールドル</string>
+    <string name="currency_thb">タイバーツ</string>
+    <string name="currency_try">トルコリラ</string>
+    <string name="currency_usd">米ドル</string>
+    <string name="currency_zar">南アフリカランド</string>
+</resources>
